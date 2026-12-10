@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+}
+
+header{
+    background-color: brown;
+    text-transform: uppercase;
+    height: 100px;
+
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    list-style: none;
+    background-color: gray;
+    color: aliceblue;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+footer{
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background-color: rgb(70, 129, 70);
+}

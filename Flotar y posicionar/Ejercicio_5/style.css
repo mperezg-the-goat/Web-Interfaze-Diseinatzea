@@ -64,7 +64,7 @@ main {
   margin-bottom: 0;
 }
 
-.contet > h2 {
+.contet  h2 {
   font-size: 20px;
   text-transform: uppercase;
 
@@ -78,7 +78,7 @@ main {
 
 article {
   display: flex;
-  gap: 18px;
+  gap: 20px;
   align-items: stretch;
 }
 

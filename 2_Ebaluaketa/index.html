@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Login page</title>
+  </head>
+
+  <body>
+    <section class="flex flex-col md:flex-row justify-center items-center min-h-screen bg-blue-200 p-6 gap-8">
+
+      <!-- Imagen -->
+      <div class="w-full md:w-1/2 flex justify-center">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg"
+          alt="Big Buck Bunny"
+          class="w-full max-w-xl object-contain"
+        />
+      </div>
+
+      <!-- Formulario -->
+      <div class="w-full max-w-md p-5">
+
+        <h1 class="font-bold text-base mb-12">
+          Big Buck Bunny
+        </h1>
+
+        <h2 class="font-bold text-2xl mb-6">
+          Sartu zure kontuan
+        </h2>
+
+        <form action="#" method="POST">
+
+          <!-- Email -->
+          <div class="mb-5">
+            <label class="block text-gray-600 mb-2">
+              Posta elektroniko helbidea
+            </label>
+
+            <input
+              type="email"
+              placeholder="Enter Email Address"
+              autofocus
+              autocomplete="email"
+              required
+              class="w-full p-4 bg-gray-200 rounded-xl outline-none"
+            />
+          </div>
+
+          <!-- Password -->
+          <div class="mb-3">
+            <label class="block text-gray-600 mb-2">
+              Pasahitza
+            </label>
+
+            <input
+              type="password"
+              placeholder="Enter Password"
+              minlength="6"
+              autocomplete="current-password"
+              required
+              class="w-full p-4 bg-gray-200 rounded-xl outline-none"
+            />
+          </div>
+
+          <!-- Forgot password -->
+          <div class="text-right mb-7">
+            <a href="#" class="text-gray-700 text-sm">
+              Pasahitza ahaztu duzu?
+            </a>
+          </div>
+
+          <!-- Button -->
+          <button
+            type="submit"
+            class="w-full h-12 text-white font-bold bg-blue-500 rounded-lg hover:bg-blue-600"
+          >
+            Sartu
+          </button>
+
+        </form>
+
+        <hr class="my-6 border-gray-300" />
+
+        <!-- Create account -->
+        <p class="mb-12">
+          Ez duzu konturik?
+          <a href="#" class="text-blue-500 font-semibold">
+            Sortu kontu bat
+          </a>
+        </p>
+
+        <!-- Copyright -->
+        <p class="text-gray-500 text-sm">
+          &copy; 2026 Markel Perez.
+        </p>
+
+      </div>
+    </section>
+  </body>
+</html>
